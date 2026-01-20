@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShieldMatch AI - Identificador de Escudos</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Shield<span>Match</span> AI</h1>
+            <p>Análise de similaridade por produto interno matricial</p>
+        </header>
+
+        <main>
+            <section class="upload-section">
+                <div class="drop-zone" id="drop-zone">
+                    <span class="drop-zone__prompt">Arraste o escudo aqui ou clique para upload</span>
+                    <input type="file" name="myFile" id="imageInput" class="drop-zone__input" accept="image/*">
+                </div>
+            </section>
+
+            <section class="comparison-area">
+                <div class="card" id="user-preview">
+                    <h3>Sua Imagem (Processada)</h3>
+                    <div class="canvas-container">
+                        <canvas id="userCanvas"></canvas>
+                    </div>
+                    <p class="status">Aguardando imagem...</p>
+                </div>
+
+                <div class="vs-icon">VS</div>
+
+                <div class="card" id="match-result">
+                    <h3>Time Identificado</h3>
+                    <div class="result-placeholder">
+                        <img id="matchedShield" src="" alt="Resultado" style="display: none;">
+                        <div id="loader" class="loader" style="display: none;"></div>
+                    </div>
+                    <p id="matchName">Pendente</p>
+                    <div class="similarity-score">
+                        Similaridade: <span id="scoreValue">0%</span>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 - Desenvolvido com Álgebra Linear e Web Standards</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
